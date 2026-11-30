@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge Four Games</title>
+<meta name="description" content="Bridge Four Games makes small, cozy games for phones and browsers: Huzzah! Faire Tycoon and Flapjack Stack.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Bridge Four Games">
+<meta property="og:description" content="Small, cozy games for phones and browsers.">
+<meta property="og:image" content="https://bridgefourgames.github.io/huzzah-faire-tycoon.jpg">
+<style>
+@font-face{font-family:MedievalSharp;src:url(medievalsharp-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--field:#2c6a2a;--field2:#1f4f1e;--parch:#f7e9c6;--parch2:#ecd8a8;--line:#d4bb86;--ink:#3a2414;--ink2:#6b4a2b;--crimson:#b3261e;--crimson2:#8e1b14;--cream:#fff6dd}
+*{box-sizing:border-box}
+html{background:var(--field2)}
+body{margin:0;min-height:100vh;color:var(--ink);font:700 17px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 0%,#3d8a39 0%,var(--field) 45%,var(--field2) 100%)}
+a{color:var(--crimson2)}
+.bunting{display:block;width:100%;height:56px}
+header{text-align:center;padding:8px 20px 28px;color:var(--cream)}
+h1{margin:0;font:400 clamp(40px,8vw,72px)/1.05 MedievalSharp,Georgia,serif;letter-spacing:.5px;text-shadow:0 3px 0 #1c3d1b,0 0 18px rgba(0,0,0,.25)}
+.tag{margin:10px 0 0;font-weight:800;font-size:clamp(17px,2.6vw,21px);opacity:.95}
+main{max-width:1040px;margin:0 auto;padding:0 20px 40px}
+.games{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{background:var(--parch);border-radius:20px;overflow:hidden;box-shadow:0 6px 0 var(--line),0 14px 30px rgba(0,0,0,.25);display:flex;flex-direction:column}
+.card img.hero{display:block;width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover;background:var(--parch2)}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.title{display:flex;align-items:center;gap:12px}
+.title img{width:52px;height:52px;border-radius:12px;box-shadow:0 2px 0 var(--line)}
+h2{margin:0;font:400 30px/1.1 MedievalSharp,Georgia,serif;color:var(--crimson2)}
+.card p{margin:0}
+.status{font-weight:800;font-size:14px;letter-spacing:.3px;text-transform:uppercase;color:var(--ink2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;background:var(--crimson);color:var(--cream);box-shadow:0 3px 0 var(--crimson2)}
+.btn.alt{background:transparent;color:var(--crimson2);box-shadow:none;border:2px solid var(--line)}
+.btn:hover{filter:brightness(1.06)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffc300;outline-offset:2px}
+.small{font-size:14px;color:var(--ink2)}
+.band{margin-top:26px;background:var(--parch);border-radius:20px;padding:22px 24px;box-shadow:0 6px 0 var(--line)}
+.band h2{font-size:28px;margin-bottom:6px}
+.band p{margin:0 0 14px}
+footer{text-align:center;color:var(--cream);padding:6px 20px 34px;font-size:15px}
+footer a{color:var(--cream)}
+</style>
+</head>
+<body>
+<svg class="bunting" viewBox="0 0 1000 56" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 6 Q500 40 1000 6" fill="none" stroke="#7a5230" stroke-width="2.5"/>
+  <g id="flags"></g>
+</svg>
+<header>
+  <h1>Bridge Four Games</h1>
+  <p class="tag">Small, cozy games for phones and browsers.</p>
+</header>
+<main>
+  <section class="games" aria-label="Our games">
+    <article class="card">
+      <img class="hero" src="huzzah-faire-tycoon.jpg" width="800" height="391" alt="Huzzah! Faire Tycoon: striped renaissance faire tents under bunting">
+      <div class="body">
+        <div class="title"><img src="huzzah-icon.png" width="52" height="52" alt=""><h2>Huzzah! Faire Tycoon</h2></div>
+        <p>A cozy idle tycoon. Start with a single turkey leg stand and grow the grandest renaissance faire in the realm, from pickle barrels to the Queen's own pavilion.</p>
+        <p>The Yule Faire runs December 1 to January 6: snow on the tents, a gift under the tree every day, and doubled prizes.</p>
+        <p class="status">Free web demo now · Android app coming soon</p>
+        <div class="btns">
+          <a class="btn" href="https://bridgefourgames.itch.io/huzzah-faire-tycoon">Play the free demo</a>
+          <a class="btn alt" href="https://groups.google.com/g/flapjack-stack-testers">Test it on Android</a>
+        </div>
+        <p class="small"><a href="https://docs.google.com/document/d/e/2PACX-1vRHplBnpp1QtpVweel5y4ThtA5YhvFpF7JTCsE7I_K5Zi6I7m9lcM95poV-e-mbKdQQczFQtlzD7wLu/pub">Privacy policy</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <img class="hero" src="flapjack-stack.jpg" width="800" height="391" alt="Flapjack Stack: a tall stack of pancakes">
+      <div class="body">
+        <div class="title"><img src="flapjack-icon.png" width="52" height="52" alt=""><h2>Flapjack Stack</h2></div>
+        <p>Tap to stack pancakes sky-high, and line them up perfectly before they topple. Five flavors, a sky that changes as your tower grows, and one-tap play made for quick breaks.</p>
+        <p class="status">Android app coming soon</p>
+        <div class="btns">
+          <a class="btn" href="https://groups.google.com/g/flapjack-stack-testers">Test it on Android</a>
+        </div>
+        <p class="small"><a href="https://docs.google.com/document/d/e/2PACX-1vQ5T4TWtQH1SBu3DBS3EN9vE5rsIV8t68TF8ROIRQq4ZDGzmmXc0hDfPRJyS7EbEq6T1ztjJZ1f-zMF/pub">Privacy policy</a></p>
+      </div>
+    </article>
+  </section>
+  <section class="band" aria-labelledby="testers">
+    <h2 id="testers">Play our games first</h2>
+    <p>Before a new game can launch, Google Play asks for a short closed test. Join our tester group with the Google account you use on your Android phone, and we'll send the invite links as soon as testing opens. One group covers both games.</p>
+    <a class="btn" href="https://groups.google.com/g/flapjack-stack-testers">Join the tester group</a>
+  </section>
+  <section class="band" aria-labelledby="contact">
+    <h2 id="contact">Say hello</h2>
+    <p>Questions, ideas or bug reports? Email <a href="mailto:bridgefourgamesstudio@gmail.com">bridgefourgamesstudio@gmail.com</a>. You can also find us on <a href="https://bridgefourgames.itch.io">itch.io</a> and <a href="https://www.facebook.com/profile.php?id=61597264310846">Facebook</a>.</p>
+  </section>
+</main>
+<footer>© 2026 Bridge Four Games</footer>
+<script>
+// pennants along the bunting line
+(function () {
+  var g = document.getElementById('flags'), cols = ['#c1121f', '#ffb703', '#1d4ed8', '#fff1d6', '#7b2cbf', '#2d6a4f'], n = 24, out = '';
+  for (var k = 0; k < n; k++) {
+    var u = (k + .5) / n, x = u * 1000, y = 6 + 68 * u * (1 - u), w = 15;
+    out += '<path d="M' + (x - w) + ' ' + y + 'L' + (x + w) + ' ' + y + 'L' + x + ' ' + (y + 30) + 'Z" fill="' + cols[k % cols.length] + '"/>';
+  }
+  g.innerHTML = out;
+})();
+</script>
+</body>
+</html>
